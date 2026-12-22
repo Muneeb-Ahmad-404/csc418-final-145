@@ -20,4 +20,12 @@ public class Calculator {
         }
         return a / b;
     }
+    
+    // Personal formula: score(x) = x * K + C, with K = 3 and C = 2 (N = 145)
+    static final int K = 3;
+    static final int C = 2;
+
+    public int score(int x) {
+        return x * K + C;
+    }
 }
